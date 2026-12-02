@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <!-- <img src="./assets/hero-dark.svg" alt="IMESH // OS — Imesh Sandeepa, Founder at Vexora IT Solutions" width="100%" /> -->
+    <img src="./assets/hero-dark.svg" alt="IMESH // OS — Imesh Sandeepa, Founder at Vexora IT Solutions" width="100%" />
   </picture>
 
   <br /><br />
