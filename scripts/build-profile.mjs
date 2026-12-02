@@ -251,7 +251,7 @@ function renderHeroSvg(metrics, totalContribs, theme) {
 
   <rect x="30" y="118" width="486" height="28" rx="3" fill="${t.surface}" stroke="${t.border}" stroke-width="1" />
   <rect x="30" y="118" width="3" height="28" fill="${t.accent}" />
-  <text x="44" y="136" class="mono role-txt cycle1">&gt; FOUNDER @ VEXORA IT SOLUTIONS</text>
+  // <text x="44" y="136" class="mono role-txt cycle1">&gt; FOUNDER @ VEXORA IT SOLUTIONS</text>
   <text x="44" y="136" class="mono role-txt cycle2">&gt; FULL-STACK ENGINEER · SAAS &amp; DESKTOP SYSTEMS</text>
   <text x="44" y="136" class="mono role-txt cycle3">&gt; WEB &amp; GRAPHIC DESIGNER · UI ARCHITECTURE</text>
 
