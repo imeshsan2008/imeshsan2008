@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="IMESH OS — Imesh Sandeepa, Founder at Vexora IT Solutions">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="IMESH OS — Imesh Sandeepa">
   <defs>
     <clipPath id="hero-clip-dark">
       <rect x="0.5" y="0.5" width="899" height="291" rx="8" />
@@ -54,7 +54,7 @@
 
   <rect x="30" y="118" width="486" height="28" rx="3" fill="#161B22" stroke="#30363D" stroke-width="1" />
   <rect x="30" y="118" width="3" height="28" fill="#DC2626" />
-  // <text x="44" y="136" class="mono role-txt cycle1">&gt; FOUNDER @ VEXORA IT SOLUTIONS</text>
+  <!-- // <text x="44" y="136" class="mono role-txt cycle1">&gt; FOUNDER @ VEXORA IT SOLUTIONS</text> -->
   <text x="44" y="136" class="mono role-txt cycle2">&gt; FULL-STACK ENGINEER · SAAS &amp; DESKTOP SYSTEMS</text>
   <text x="44" y="136" class="mono role-txt cycle3">&gt; WEB &amp; GRAPHIC DESIGNER · UI ARCHITECTURE</text>
 
