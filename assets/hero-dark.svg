@@ -85,7 +85,7 @@
   <text x="582" y="70" class="mono term-cmd">$ whoami --spec</text>
   <rect x="858" y="62" width="10" height="8" rx="1" fill="#DC2626" class="pulse" />
 
-  <text x="582" y="100" class="mono term-k">org     </text><text x="646" y="100" class="mono term-v">Vexora IT Solutions (Founder)</text>
+  <!-- <text x="582" y="100" class="mono term-k">org     </text><text x="646" y="100" class="mono term-v">Vexora IT Solutions (Founder)</text> -->
   <text x="582" y="121" class="mono term-k">focus   </text><text x="646" y="121" class="mono term-v">SaaS · Extensions · Utilities</text>
   <text x="582" y="142" class="mono term-k">code    </text><text x="646" y="142" class="mono term-v">JS · Node · Python · Postgres</text>
   <text x="582" y="163" class="mono term-k">design  </text><text x="646" y="163" class="mono term-v">UI/UX · PS · AI · CorelDRAW</text>
