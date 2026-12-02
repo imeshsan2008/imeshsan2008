@@ -54,7 +54,7 @@
 
   <rect x="30" y="118" width="486" height="28" rx="3" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
   <rect x="30" y="118" width="3" height="28" fill="#CC0000" />
-  <text x="44" y="136" class="mono role-txt cycle1">&gt; FOUNDER @ VEXORA IT SOLUTIONS</text>
+  // <text x="44" y="136" class="mono role-txt cycle1">&gt; FOUNDER @ VEXORA IT SOLUTIONS</text>
   <text x="44" y="136" class="mono role-txt cycle2">&gt; FULL-STACK ENGINEER · SAAS &amp; DESKTOP SYSTEMS</text>
   <text x="44" y="136" class="mono role-txt cycle3">&gt; WEB &amp; GRAPHIC DESIGNER · UI ARCHITECTURE</text>
 
@@ -68,7 +68,7 @@
 
     <rect x="124" y="0" width="114" height="54" rx="4" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
     <text x="136" y="18" class="mono kpi-k">12M COMMITS</text>
-    <text x="136" y="42" class="mono kpi-va">303</text>
+    <text x="136" y="42" class="mono kpi-va">304</text>
 
     <rect x="248" y="0" width="114" height="54" rx="4" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
     <text x="260" y="18" class="mono kpi-k">CODEBASE</text>
